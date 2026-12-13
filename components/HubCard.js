@@ -7,7 +7,7 @@ const IMAGES = {
   ogtae:      '/images/placeholder-cards/ogta.jpeg',
   mkt:        '/images/placeholder-cards/mkt.jpeg',
   bd:         '/images/placeholder-cards/BD.jpeg',
-  pm:         '/images/placeholder-cards/pm.png',
+  pm:         '/images/placeholder-cards/pm.jpeg',
   fnl:        '/images/placeholder-cards/fnl.png',
   expansions: '/images/placeholder-cards/exp.png',
 };

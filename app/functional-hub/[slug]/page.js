@@ -15,7 +15,7 @@ const HUB_IMAGES = {
   ogtae:      '/images/placeholder-cards/ogta.jpeg',
   mkt:        '/images/placeholder-cards/mkt.jpeg',
   bd:         '/images/placeholder-cards/BD.jpeg',
-  pm:         '/images/placeholder-cards/pm.png',
+  pm:         '/images/placeholder-cards/pm.jpeg',
   fnl:        '/images/placeholder-cards/fnl.png',
   im:         'https://picsum.photos/seed/im-hero/1200/500',
   expansions: '/images/placeholder-cards/exp.png',
